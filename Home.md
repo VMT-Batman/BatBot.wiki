@@ -7,7 +7,7 @@ help | _Displays a list of BatBots commands_ | `b!help`
 invite | _Sends an invite that allows people to invite BatBot to the server_ | `b!invite`
 clear | _Clears x amount of messages from a server_ | `b!clear < x >`
 kick | _Yeet someone out of your server_ | `b!kick < @whoever needs to be yeeted >`
-mute/unmute| _Mutes/unmutes anyone you'd like_ | `b!mute @Whoever you want to mute/unmute`
+mute/unmute| _Mutes/unmutes anyone you'd like_ | `b!mute/unmute @Whoever you want to mute/unmute`
 warn | _Tell someone in your server to stop being a loser_ | `b!warn <@whoever> <reason in a word>`
 join| _Allows BatBot to join Voice Channels. (Although he doesn't do anything yet)_ | `b!join`
 leave| _BatBot will leave Voice Channels_ | `b!leave`
