@@ -27,5 +27,4 @@ Commands | Actions | Example |
 --- | --- | ---
 bio | _Papa Bio is a god._ | `b!bio`
 juda | _Pacific Playeur_ | `b!juda`
-pit | _Shows Put fighter cheating in every game with his chameleon eyes_ | `b!pit`
 riley | _NukaColaRileys toe pics as well as a quote showing her addiction to sex_ | `b!riley`
