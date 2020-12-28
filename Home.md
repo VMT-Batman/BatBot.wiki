@@ -13,6 +13,8 @@ join| _Allows BatBot to join Voice Channels. (Although he doesn't do anything ye
 leave| _BatBot will leave Voice Channels_ | `b!leave`
 confirm | _Will either confirm or deny something someone has just said_ | `Am I tall? b!confirm`
 sookan | _Just try it_ | `b!sookan`
+tits| _Random titty streamer on Twitch_ | `b!tits`
+submit | _Submit a titty streamer to add to the list_ | `b!submit <streamers URL>`
 starbucks | _Starbucks gift cards for cheaper_ | `b!starbucks`
 
 ## Works in Progress
