@@ -1,4 +1,6 @@
 # BatBot
+BatBot Invite [Link](https://discord.com/oauth2/authorize?client_id=740309408755744828&scope=bot)
+
 A full list of BatBots commands
 
 Commands | Actions | Example |
