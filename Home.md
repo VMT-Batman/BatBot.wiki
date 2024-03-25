@@ -29,6 +29,6 @@ play | _A very very basic music bot (Needs YouTube LINK)_ | `b!play <YouTube Lin
 ## Fallout 76
 Commands | Actions | Example |
 --- | --- | ---
-bio | _Papa Bio is a god._ | `b!bio`
+bio | _Papa Bio_ | `b!bio`
 juda | _Pacific Playeur_ | `b!juda`
-riley | _NukaColaRileys toe pics as well as a quote showing her addiction to sex_ | `b!riley`
+riley | _NukaColaRiley lol_ | `b!riley`
